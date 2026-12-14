@@ -8,3 +8,7 @@ HOST-SUFFIX,brew.sh,Homebrew
 # OrbStack updates (appcast + dmg download)
 HOST,api-updates.orbstack.dev,Homebrew
 HOST,cdn-updates.orbstack.dev,Homebrew
+
+# iTerm2 updates (appcast + zip download)
+HOST,iterm2.com,Homebrew
+HOST-SUFFIX,iterm2.com,Homebrew
