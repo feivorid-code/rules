@@ -1,0 +1,18 @@
+# Zai
+
+# Z.ai API endpoints (OpenAI-compatible paas/v4 and Anthropic-compatible).
+HOST,api.z.ai,Zai
+
+# Z.ai chat, docs, and main site.
+HOST,z.ai,Zai
+HOST,chat.z.ai,Zai
+HOST,docs.z.ai,Zai
+
+# Static assets, CDN, and telemetry used by Z.ai.
+HOST,z-cdn.chatglm.cn,Zai
+HOST,static.bigmodel.cn,Zai
+HOST,j2c03hoppk-default-cn.rum.aliyuncs.com,Zai
+
+# Broad coverage for current and future Z.ai services.
+HOST-SUFFIX,z.ai,Zai
+HOST-SUFFIX,chatglm.cn,Zai
