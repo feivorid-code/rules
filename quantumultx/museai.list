@@ -1,0 +1,20 @@
+# MuseAI
+
+# Meta AI / Muse Spark web, macOS/iOS apps, and API.
+HOST,meta.ai,MuseAI
+HOST,www.meta.ai,MuseAI
+HOST,api.meta.ai,MuseAI
+HOST,graph.meta.ai,MuseAI
+HOST,about.meta.ai,MuseAI
+HOST,ai.meta.com,MuseAI
+HOST,llama.com,MuseAI
+HOST,www.llama.com,MuseAI
+
+# Meta AI uploads/media. Shared fbcdn.net/facebook.com are left to instagram.list/threads.list to avoid policy conflicts.
+HOST,fbsbx.com,MuseAI
+HOST,lookaside.fbsbx.com,MuseAI
+
+# Broad coverage for all sub hosts of Meta AI.
+HOST-SUFFIX,meta.ai,MuseAI
+HOST-SUFFIX,llama.com,MuseAI
+HOST-SUFFIX,fbsbx.com,MuseAI

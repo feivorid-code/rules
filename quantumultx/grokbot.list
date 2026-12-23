@@ -1,0 +1,29 @@
+# GrokBot
+
+# Grok web, macOS/iOS apps, and account authentication.
+HOST,grok.com,Grok
+HOST,www.grok.com,Grok
+HOST,accounts.grok.com,Grok
+HOST,auth.grok.com,Grok
+HOST,assets.grok.com,Grok
+HOST,livekit.grok.com,Grok
+HOST,grok.x.com,Grok
+HOST,grokipedia.com,Grok
+HOST,www.grokipedia.com,Grok
+
+# xAI accounts, API, console, docs, and status.
+HOST,x.ai,Grok
+HOST,www.x.ai,Grok
+HOST,accounts.x.ai,Grok
+HOST,api.x.ai,Grok
+HOST,console.x.ai,Grok
+HOST,docs.x.ai,Grok
+HOST,status.x.ai,Grok
+HOST,grok.x.ai,Grok
+
+# Broad coverage for all sub hosts of Grok/xAI clients.
+# In-app Grok on x.com (/i/api/.../grok) is covered by x.list, not here.
+HOST-SUFFIX,grok.com,Grok
+HOST-SUFFIX,grokipedia.com,Grok
+HOST-SUFFIX,x.ai,Grok
+HOST-SUFFIX,xai.io,Grok
