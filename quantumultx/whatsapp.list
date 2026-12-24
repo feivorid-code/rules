@@ -1,0 +1,7 @@
+# WhatsApp
+
+# WhatsApp web, desktop (macOS), iOS, business, and official short links.
+# whatsapp.net covers messaging, media, and CDN hosts (g.whatsapp.net, mmg.whatsapp.net, etc.).
+HOST-SUFFIX,whatsapp.com,WhatsApp
+HOST-SUFFIX,whatsapp.net,WhatsApp
+HOST-SUFFIX,wa.me,WhatsApp
